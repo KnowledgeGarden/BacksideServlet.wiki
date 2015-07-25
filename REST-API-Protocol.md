@@ -10,7 +10,7 @@ The protocol entails a REST URL which includes:
 2. a JSON string which includes:
    * Verb
    * UserIdentity (on most POST operations)
-   * Cargo (on most POST operations).<br/>
+   * Cargo (on most POST operations).<br/><br/>
 ### Example 1 Listing a Client's Users in the TopicMap
 Some sample Javascript code:<br/><br/>
     self.getCoreQuery = function(verb, userId, userIP) {<br/>
